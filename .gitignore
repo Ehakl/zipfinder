@@ -1,5 +1,6 @@
 node_modules/
 dist/
+src/backend/.wrangler/
 .env
 .env.*
 .DS_Store
