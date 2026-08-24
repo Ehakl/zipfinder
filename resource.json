@@ -1,0 +1,76 @@
+{
+  "title": "Zip Code / City Lookup",
+  "description": "Resolves postal/ZIP codes and city locations to geographic details including city, state/region, country, coordinates, and associated zip codes using Zippopotam.us.",
+  "componentScope": {
+    "supportedIntents": [
+      {
+        "intent": "postal-code-lookup",
+        "description": "Resolves a specific postal or ZIP code to city, state, country, and coordinates.",
+        "example": [
+          "Zip code 90210",
+          "What city is zip code 10001",
+          "Which state is zip code 10001 in",
+          "Postal code 94016",
+          "pincode 60601"
+        ]
+      },
+      {
+        "intent": "city-lookup",
+        "description": "Resolves a city and state/region to its location info and associated postal codes.",
+        "example": [
+          "Zip codes for Belmont Massachusetts",
+          "City lookup Belmont MA",
+          "Zip codes in Miami Florida"
+        ]
+      }
+    ]
+  },
+  "schema": {
+    "$defs": {
+      "country": {
+        "type": "string",
+        "description": "Two-letter country code (default: US)."
+      },
+      "postalCode": {
+        "type": "string",
+        "description": "5-digit US ZIP code or international postal code format."
+      },
+      "state": {
+        "type": "string",
+        "description": "Two-letter US state code or full state name."
+      },
+      "city": {
+        "type": "string",
+        "description": "City name."
+      }
+    },
+    "type": "object",
+    "description": "Location lookup request payload.",
+    "properties": {
+      "type": {
+        "type": "string",
+        "enum": ["postal-code-lookup", "city-lookup"],
+        "description": "Lookup operation type."
+      },
+      "filters": {
+        "type": "object",
+        "properties": {
+          "country": { "$ref": "#/$defs/country" },
+          "postalCode": { "$ref": "#/$defs/postalCode" },
+          "state": { "$ref": "#/$defs/state" },
+          "city": { "$ref": "#/$defs/city" }
+        },
+        "additionalProperties": true
+      },
+      "entities": {
+        "collections": [
+          "HD_LOCATION.ZIP_CODES",
+          "HD_LOCATION.CITIES",
+          "HD_LOCATION.STATES_ADMIN1",
+          "HD_LOCATION.COUNTIES_ADMIN2"
+        ]
+      }
+    },
+    "required": ["type", "filters", "entities"]
+  }
+}

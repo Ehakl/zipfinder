@@ -1,0 +1,309 @@
+[
+  {
+    "component": "@hyperdart/zipfinder",
+    "componentID": 0,
+    "componentPrimaryName": "Zip Code / City Lookup",
+    "templateID": 1001,
+    "entities": [
+      {
+        "word": "90210",
+        "wgID": 1001,
+        "wgName": "CITIES",
+        "collectionName": "ZIP_CODES",
+        "collectionType": "HD_LOCATION",
+        "wgUGC": 0,
+        "templateID": 0,
+        "entityInfo": {
+          "Country": "US"
+        },
+        "compInfo": null,
+        "entityType": "LOCATION",
+        "sourceID": "Q127856",
+        "IDs": null,
+        "componentName": "@hyperdart/zipfinder",
+        "componentID": 0,
+        "info": {
+          "Type": "zipCodes"
+        },
+        "description": "Beverly Hills",
+        "qualifierReqd": 0,
+        "priority": 5,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "",
+        "relevanceScore": 80.19,
+        "sourceValue": 34658,
+        "index": 9,
+        "wgInfo": {
+          "Type": "zipCodes"
+        },
+        "primaryID": "Q127856"
+      }
+    ],
+    "query": "Zip code 90210",
+    "componentEnabled": true,
+    "keyword": [
+      {
+        "word": "zip code",
+        "description": ""
+      }
+    ],
+    "compInfo": null,
+    "queryTerm": "zip code 90210",
+    "disambiguationType": 3,
+    "userLocation": {
+      "position": {
+        "coords": {
+          "latitude": 34.0901,
+          "longitude": -118.4065
+        },
+        "city": "Beverly Hills",
+        "country": "United States",
+        "countryCode": "US",
+        "place": "California",
+        "timezone": [
+          "America/Los_Angeles"
+        ]
+      },
+      "source": "ip",
+      "time": 1787225927054
+    },
+    "ugc": false,
+    "time": "2026-08-21T13:06:23.450Z",
+    "qualifierReqd": false,
+    "genericQuery": "zip code HD_LOCATION__ZIP_CODES",
+    "unambiguous": true,
+    "unresolvedQuery": "",
+    "queryRegex": "zip\\s*code\\s+HD_LOCATION__ZIP_CODES.*",
+    "explain": {
+      "tC": 14,
+      "uC": 0,
+      "tW": 3,
+      "uW": 0,
+      "pR": 100
+    },
+    "wgUGC": false,
+    "quickView": 3,
+    "suggestedPlace": "sidebar",
+    "_processedQuery": "zip code 90210",
+    "_disambiguationType": 3,
+    "componentType": "internal"
+  },
+  {
+    "component": "@hyperdart/zipfinder",
+    "componentID": 0,
+    "componentPrimaryName": "Zip Code / City Lookup",
+    "templateID": 1002,
+    "entities": [
+      {
+        "word": "Belmont",
+        "wgID": 1000,
+        "wgName": "CITIES",
+        "collectionName": "CITIES",
+        "collectionType": "HD_LOCATION",
+        "wgUGC": 0,
+        "templateID": 0,
+        "entityInfo": {
+          "geo": {
+            "tz": "America/New_York",
+            "lat": 42.4128,
+            "city": "Belmont",
+            "long": -71.2044,
+            "state": "Massachusetts",
+            "country": "United States",
+            "district": "Middlesex County",
+            "stateAbb": "MA",
+            "stateCode": "US.MA",
+            "countryQID": "Q30",
+            "countryCode": "US"
+          },
+          "labelSource": "wiki"
+        },
+        "compInfo": null,
+        "entityType": "LOCATION",
+        "sourceID": "5327455",
+        "IDs": {
+          "wikiQID": "Q816099",
+          "geonameID": 5327455
+        },
+        "componentName": "@hyperdart/zipfinder",
+        "componentID": 0,
+        "info": {
+          "Type": "cities"
+        },
+        "description": "city in Massachusetts, United States",
+        "qualifierReqd": 0,
+        "priority": 7,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "",
+        "relevanceScore": 90.15,
+        "sourceValue": 27218,
+        "index": 14,
+        "wgInfo": {
+          "Type": "cities"
+        },
+        "primaryID": "5327455"
+      }
+    ],
+    "query": "Zip codes for Belmont Massachusetts",
+    "componentEnabled": true,
+    "keyword": [],
+    "compInfo": null,
+    "queryTerm": "zip codes for belmont massachusetts",
+    "disambiguationType": 2,
+    "ugc": false,
+    "time": "2026-08-21T13:07:27.599Z",
+    "qualifierReqd": false,
+    "genericQuery": "zip codes for HD_LOCATION__CITIES massachusetts",
+    "unresolvedQuery": "",
+    "unambiguous": true,
+    "queryRegex": "(zip|postal)\\s*codes?\\s+(for|in)\\s+HD_LOCATION__CITIES.*",
+    "quickView": 3,
+    "suggestedPlace": "sidebar",
+    "_processedQuery": "zip codes for belmont massachusetts",
+    "_disambiguationType": 2,
+    "componentType": "internal"
+  },
+  {
+    "component": "@hyperdart/zipfinder",
+    "componentID": 0,
+    "componentPrimaryName": "Zip Code / City Lookup",
+    "templateID": 1003,
+    "entities": [
+      {
+        "word": "New York",
+        "wgID": 1000,
+        "wgName": "CITIES",
+        "collectionName": "CITIES",
+        "collectionType": "HD_LOCATION",
+        "wgUGC": 0,
+        "templateID": 0,
+        "entityInfo": {
+          "geo": {
+            "tz": "America/New_York",
+            "lat": 40.7128,
+            "city": "New York",
+            "long": -74.0060,
+            "state": "New York",
+            "country": "United States",
+            "district": "New York County",
+            "stateAbb": "NY",
+            "stateCode": "US.NY",
+            "countryQID": "Q30",
+            "countryCode": "US"
+          },
+          "labelSource": "wiki"
+        },
+        "compInfo": null,
+        "entityType": "LOCATION",
+        "sourceID": "5128581",
+        "componentName": "@hyperdart/zipfinder",
+        "componentID": 0,
+        "info": {
+          "Type": "cities"
+        },
+        "description": "city in New York, United States",
+        "qualifierReqd": 0,
+        "priority": 10,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "",
+        "relevanceScore": 99.0,
+        "sourceValue": 5128581,
+        "index": 0,
+        "wgInfo": {
+          "Type": "cities"
+        },
+        "primaryID": "5128581"
+      }
+    ],
+    "query": "new york",
+    "componentEnabled": true,
+    "keyword": [
+      {
+        "word": "new york",
+        "description": ""
+      }
+    ],
+    "compInfo": null,
+    "queryTerm": "new york",
+    "disambiguationType": 2,
+    "ugc": false,
+    "time": "2026-08-24T12:00:00.000Z",
+    "qualifierReqd": false,
+    "genericQuery": "HD_LOCATION__CITIES",
+    "unresolvedQuery": "",
+    "unambiguous": true,
+    "queryRegex": ".*",
+    "quickView": 3,
+    "suggestedPlace": "sidebar",
+    "_processedQuery": "new york",
+    "_disambiguationType": 2,
+    "componentType": "internal"
+  },
+  {
+    "component": "@hyperdart/zipfinder",
+    "componentID": 0,
+    "componentPrimaryName": "Zip Code / City Lookup",
+    "templateID": 1004,
+    "entities": [
+      {
+        "word": "10001",
+        "wgID": 1001,
+        "wgName": "CITIES",
+        "collectionName": "ZIP_CODES",
+        "collectionType": "HD_LOCATION",
+        "wgUGC": 0,
+        "templateID": 0,
+        "entityInfo": {
+          "Country": "US"
+        },
+        "compInfo": null,
+        "entityType": "LOCATION",
+        "sourceID": "Q10001",
+        "componentName": "@hyperdart/zipfinder",
+        "componentID": 0,
+        "info": {
+          "Type": "zipCodes"
+        },
+        "description": "New York, NY",
+        "qualifierReqd": 0,
+        "priority": 8,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "",
+        "relevanceScore": 95.0,
+        "sourceValue": 10001,
+        "index": 0,
+        "wgInfo": {
+          "Type": "zipCodes"
+        },
+        "primaryID": "Q10001"
+      }
+    ],
+    "query": "10001",
+    "componentEnabled": true,
+    "keyword": [
+      {
+        "word": "zip code",
+        "description": ""
+      }
+    ],
+    "compInfo": null,
+    "queryTerm": "10001",
+    "disambiguationType": 3,
+    "ugc": false,
+    "time": "2026-08-24T12:00:00.000Z",
+    "qualifierReqd": false,
+    "genericQuery": "HD_LOCATION__ZIP_CODES",
+    "unresolvedQuery": "",
+    "unambiguous": true,
+    "queryRegex": ".*",
+    "quickView": 3,
+    "suggestedPlace": "sidebar",
+    "_processedQuery": "10001",
+    "_disambiguationType": 3,
+    "componentType": "internal"
+  }
+]
